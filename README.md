@@ -19,7 +19,7 @@ Use them if you want an AI assistant that tells you what your coworkers won't.
 
 | Skill | What it does |
 |---|---|
-| [honest-feedback](./AGENTS.md) | Tells you the truth. Challenges assumptions, pokes holes in your thinking, disagrees when it genuinely disagrees. |
+| [AGENTS.md](./AGENTS.md) | Tells you the truth. Challenges assumptions, pokes holes in your thinking, disagrees when it genuinely disagrees. |
 | [anti-gold-plating](https://github.com/TulossSolutions/anti-gold-plating)|Keep AI-assisted work within the scope you actually approved. It establish clear boundaries, obtain explicit approval for additional work or alternative approaches, and compare the result against the original request before delivery |
 | *More coming — PRs welcome.* | |
 
